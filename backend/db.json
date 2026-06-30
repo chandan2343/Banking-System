@@ -1,0 +1,122 @@
+{
+  "register": [
+    {
+      "username": "chandan r s",
+      "email": "chandan@gmail.com",
+      "password": "1234",
+      "phNum": "9611346342",
+      "id": "AlEVtUpjoug"
+    }
+  ],
+  "accounts": [
+    {
+      "AccName": "Chandan",
+      "AccType": "Saving",
+      "InitialBalance": 383000,
+      "id": "9cACuw92LPw"
+    }
+  ],
+  "loans": [
+    {
+      "username": "Chandan",
+      "accountId": "9cACuw92LPw",
+      "loanType": "Car Loan",
+      "amount": 100000,
+      "tenureMonths": 12,
+      "interestRate": 5,
+      "emi": "8560.75",
+      "status": "Active",
+      "appliedDate": "30/6/2026, 8:12:23 pm",
+      "id": "iNIIMKWI10k"
+    },
+    {
+      "username": "Chandan",
+      "accountId": "9cACuw92LPw",
+      "loanType": "Car Loan",
+      "amount": 100000,
+      "tenureMonths": 12,
+      "interestRate": 5,
+      "emi": "8560.75",
+      "status": "Active",
+      "appliedDate": "30/6/2026, 8:12:31 pm",
+      "id": "bkaaNZAwZoo"
+    },
+    {
+      "username": "Chandan",
+      "accountId": "9cACuw92LPw",
+      "loanType": "Car Loan",
+      "amount": 100000,
+      "tenureMonths": 12,
+      "interestRate": 5,
+      "emi": "8560.75",
+      "status": "Active",
+      "appliedDate": "30/6/2026, 8:12:45 pm",
+      "id": "KAHQztNlmcE"
+    },
+    {
+      "username": "Chandan",
+      "accountId": "9cACuw92LPw",
+      "loanType": "Car Loan",
+      "amount": 100000,
+      "tenureMonths": 12,
+      "interestRate": 10,
+      "emi": "8791.59",
+      "status": "Active",
+      "appliedDate": "30/6/2026, 8:13:28 pm",
+      "id": "jgfaHQp2Lgg"
+    },
+    {
+      "username": "Chandan",
+      "accountId": "9cACuw92LPw",
+      "loanType": "Home Loan",
+      "amount": 200000,
+      "tenureMonths": 24,
+      "interestRate": 4,
+      "emi": "8684.98",
+      "status": "Active",
+      "appliedDate": "30/6/2026, 8:21:22 pm",
+      "id": "88gAmDFdfFs"
+    }
+  ],
+  "transactions": [
+    {
+      "accountId": "9cACuw92LPw",
+      "accountName": "Chandan",
+      "amount": "13000",
+      "description": "Party",
+      "type": "Deposit",
+      "date": "30/6/2026, 8:18:47 pm",
+      "id": "PEekOJrqYrA"
+    },
+    {
+      "accountId": "9cACuw92LPw",
+      "accountName": "Chandan",
+      "amount": "13000",
+      "description": "Party",
+      "type": "Deposit",
+      "date": "30/6/2026, 8:18:49 pm",
+      "id": "qIjsVlqCGiw"
+    },
+    {
+      "accountID": "9cACuw92LPw",
+      "accountName": "Chandan ",
+      "amount": "20000",
+      "description": "",
+      "depositType": "Savings Deposit",
+      "type": "Deposit",
+      "date": "30/6/2026, 8:20:54 pm",
+      "id": "0l_3PwpKAjg"
+    },
+    {
+      "accountId": "9cACuw92LPw",
+      "accountName": "Chandan",
+      "amount": 200000,
+      "description": "Home Loan Loan Approved",
+      "type": "Loan",
+      "date": "30/6/2026, 8:21:22 pm",
+      "id": "JGogf4UyOVA"
+    }
+  ],
+  "deposits": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
